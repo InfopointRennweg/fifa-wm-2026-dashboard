@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-11-28 20:28:58",
+    "last_updated": "2026-11-28 22:32:59",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Nach der nächsten Niederlage - Shaqiri: «Komme nicht ins Training, um auf der Bank zu sitzen»",
+            "title": "Nach Niederlage gegen Mainz - Lustrinelli muss bei Union Berlin gehen",
             "date": "28.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/e17a96.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/954571.webp"
         },
         {
-            "title": "FCB weiter in der Krise - Muci schiesst GC in der Nachspielzeit zum Sieg über Basel",
+            "title": "15. Runde der Super League - Zähes Léman-Derby endet torlos",
             "date": "28.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/54ff92.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/8b9984.webp"
         }
     ],
     "schedule": {
