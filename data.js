@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-11-28 00:10:23",
+    "last_updated": "2026-11-28 12:42:39",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Super-League-Krisenduell - Janssen gegen Jokanovic und die Sehnsucht nach dem 1. Vollerfolg",
+            "date": "28.11.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/4631b1.webp"
+        },
         {
             "title": "Bundesliga: 11. Runde - Wieder Füllkrug: Bremen kommt nach 1:3-Rückstand zurück",
             "date": "27.11.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/de2113.webp"
-        },
-        {
-            "title": "Leistungsträgerin in der Nati - Reuteler über Arsenal-Rolle: «Nicht, wie ich es mir vorstellte»",
-            "date": "27.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/0e8618.webp"
         }
     ],
     "schedule": {
