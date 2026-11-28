@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-11-28 15:44:02",
+    "last_updated": "2026-11-28 20:28:58",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Super-League-Krisenduell - Janssen gegen Jokanovic und die Sehnsucht nach dem 1. Vollerfolg",
+            "title": "Nach der nächsten Niederlage - Shaqiri: «Komme nicht ins Training, um auf der Bank zu sitzen»",
             "date": "28.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/4631b1.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/e17a96.webp"
         },
         {
-            "title": "Bundesliga: 11. Runde - Wieder Füllkrug: Bremen kommt nach 1:3-Rückstand zurück",
-            "date": "27.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/de2113.webp"
+            "title": "FCB weiter in der Krise - Muci schiesst GC in der Nachspielzeit zum Sieg über Basel",
+            "date": "28.11.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/54ff92.webp"
         }
     ],
     "schedule": {
