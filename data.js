@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-11-29 12:57:06",
+    "last_updated": "2026-11-29 15:45:23",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Internationale Fussball-News - Sehnenluxation: Bei den Bayern fällt auch Laimer aus",
+            "title": "FCL nach Rot früh dezimiert - Lugano kontert naive Luzerner aus – und spielt doch nur Remis",
             "date": "29.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/0b0312.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/0fdf926.webp"
         },
         {
-            "title": "Nach 1:8-Pleite von Schalke - Muslic übernimmt Verantwortung – rechnet aber mit Spielern ab",
+            "title": "Premier League am Sonntag - Liverpool lässt im Derby Punkte liegen",
             "date": "29.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/3feb16.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/71a177.webp"
         }
     ],
     "schedule": {
