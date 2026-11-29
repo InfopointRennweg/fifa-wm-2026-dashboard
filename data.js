@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-11-28 22:32:59",
+    "last_updated": "2026-11-29 12:57:06",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Nach Niederlage gegen Mainz - Lustrinelli muss bei Union Berlin gehen",
-            "date": "28.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/954571.webp"
+            "title": "Internationale Fussball-News - Sehnenluxation: Bei den Bayern fällt auch Laimer aus",
+            "date": "29.11.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/0b0312.webp"
         },
         {
-            "title": "15. Runde der Super League - Zähes Léman-Derby endet torlos",
-            "date": "28.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/8b9984.webp"
+            "title": "Nach 1:8-Pleite von Schalke - Muslic übernimmt Verantwortung – rechnet aber mit Spielern ab",
+            "date": "29.11.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/3feb16.webp"
         }
     ],
     "schedule": {
