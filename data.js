@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-11-29 15:45:23",
+    "last_updated": "2026-11-29 20:48:14",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "FCL nach Rot früh dezimiert - Lugano kontert naive Luzerner aus – und spielt doch nur Remis",
+            "title": "Bundesliga am Sonntag - Leverkusen dreht Partie in Dortmund – Rieder trifft per Freistoss",
             "date": "29.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/0fdf926.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/b04b76.webp"
         },
         {
-            "title": "Premier League am Sonntag - Liverpool lässt im Derby Punkte liegen",
+            "title": "Berlin-Söldnerin vor Playoffs - Mit neuem Selbstvertrauen hofft Kamber auf das dritte Tor",
             "date": "29.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/71a177.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/85f74a.webp"
         }
     ],
     "schedule": {
