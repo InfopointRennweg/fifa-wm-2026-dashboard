@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-11-30 14:54:46",
+    "last_updated": "2026-11-30 19:35:54",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "WM-Quali-Playoffs: SUI vs. AUT - Mit Spielkontrolle und Extramotivation der Fans in Richtung WM",
+            "date": "30.11.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/aa4e3f.webp"
+        },
         {
             "title": "Schweizer Gegner in Playoffs - Sommermärchen ist lange her: Österreich lechzt nach WM-Premiere",
             "date": "30.11.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/3d451af.webp"
-        },
-        {
-            "title": "News aus der Super League - Luzerns Mikolajewski für drei Spiele gesperrt",
-            "date": "30.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/8045ffa.webp"
         }
     ],
     "schedule": {
