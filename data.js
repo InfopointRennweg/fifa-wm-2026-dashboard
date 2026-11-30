@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-11-29 22:48:09",
+    "last_updated": "2026-11-30 14:54:46",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Bundesliga am Sonntag - Leverkusen dreht Partie in Dortmund – Rieder trifft per Freistoss",
-            "date": "29.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/b04b76.webp"
+            "title": "Schweizer Gegner in Playoffs - Sommermärchen ist lange her: Österreich lechzt nach WM-Premiere",
+            "date": "30.11.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/3d451af.webp"
         },
         {
-            "title": "Berlin-Söldnerin vor Playoffs - Mit neuem Selbstvertrauen hofft Kamber auf das dritte Tor",
-            "date": "29.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/85f74a.webp"
+            "title": "News aus der Super League - Luzerns Mikolajewski für drei Spiele gesperrt",
+            "date": "30.11.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/8045ffa.webp"
         }
     ],
     "schedule": {
