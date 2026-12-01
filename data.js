@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-01 07:10:37",
+    "last_updated": "2026-12-01 22:14:38",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Auf der Jagd nach Titeln - Amsterdam statt Abstiegssorgen: Touon blüht bei Ajax auf",
-            "date": "30.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/61e29b3.webp"
+            "title": "Achtelfinals im DFB-Pokal - 6:1! Bayern schiesst sich gegen Hertha den Frust von der Seele",
+            "date": "01.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/650f56.webp"
         },
         {
-            "title": "Cup-Achtelfinal am Dienstag - Underdog Brühl hofft auf seinen «Aarau-Schreck»",
-            "date": "30.11.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/9f8cea.webp"
+            "title": "Nati-Stimmen nach Hinspiel - Viel Selbstkritik, etwas Wut, aber keine Panik",
+            "date": "01.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/b3e5c2.webp"
         }
     ],
     "schedule": {
