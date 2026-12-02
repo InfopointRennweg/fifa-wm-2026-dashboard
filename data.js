@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-02 03:16:37",
+    "last_updated": "2026-12-02 11:08:20",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Achtelfinals im DFB-Pokal - 6:1! Bayern schiesst sich gegen Hertha den Frust von der Seele",
-            "date": "01.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/650f56.webp"
+            "title": "Nach exakt 100 Spielen - Aarau-Trainer Iacopetta muss nach Cup-Pleite gehen",
+            "date": "02.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/1cf958.webp"
         },
         {
-            "title": "Nati-Stimmen nach Hinspiel - Viel Selbstkritik, etwas Wut, aber keine Panik",
-            "date": "01.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/b3e5c2.webp"
+            "title": "Achtelfinal gegen YB - Basel vor Cup-Knaller: Befreiungsschlag oder Lichterlöschen?",
+            "date": "02.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/bc2730f.webp"
         }
     ],
     "schedule": {
