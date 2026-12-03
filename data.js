@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-02 14:02:02",
+    "last_updated": "2026-12-03 03:26:33",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Nach exakt 100 Spielen - Aarau-Trainer Iacopetta muss nach Cup-Pleite gehen",
+            "title": "Auslosung Cup-Viertelfinals - YB und Lugano mit Losglück – Westschweizer Derby-Gegner gesucht",
             "date": "02.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/1cf958.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/ab8831.webp"
         },
         {
-            "title": "Achtelfinal gegen YB - Basel vor Cup-Knaller: Befreiungsschlag oder Lichterlöschen?",
+            "title": "Fussball aus den Topligen - Barcelona schlägt Atletico, Arsenal lässt Punkte liegen",
             "date": "02.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/bc2730f.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/599c3b.webp"
         }
     ],
     "schedule": {
