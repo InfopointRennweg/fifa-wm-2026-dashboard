@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-03 07:58:59",
+    "last_updated": "2026-12-03 15:14:44",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Auslosung Cup-Viertelfinals - YB und Lugano mit Losglück – Westschweizer Derby-Gegner gesucht",
-            "date": "02.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ab8831.webp"
+            "title": "Internationale Fussball-News - Yamal fällt bis Ende Jahr aus",
+            "date": "03.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/fa90c6.webp"
         },
         {
-            "title": "Fussball aus den Topligen - Barcelona schlägt Atletico, Arsenal lässt Punkte liegen",
-            "date": "02.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/599c3b.webp"
+            "title": "News aus der Super League - Luzerns Toggenburger 6 bis 8 Wochen out",
+            "date": "03.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/cb35cf.webp"
         }
     ],
     "schedule": {
