@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-04 15:11:13",
+    "last_updated": "2026-12-04 21:06:29",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Nach Tätlichkeit im DFB-Pokal - Leverkusens Medina wird für 6 Spiele aus dem Verkehr gezogen",
+            "title": "Ehemaliger Uefa-Präsident - Platini verklagt Fifa auf 50 Millionen Euro Schadenersatz",
             "date": "04.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/47e3097.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/7f1159.webp"
         },
         {
-            "title": "Internationale Fussball-News - «Kleine Muskelverletzung»: Schmied fällt bis Ende Jahr aus",
+            "title": "Vor Rückspiel der WM-Playoffs - Wälti: «Haben unser Potenzial nicht halb ausgeschöpft»",
             "date": "04.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/7f89d3.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/3a82ce.webp"
         }
     ],
     "schedule": {
