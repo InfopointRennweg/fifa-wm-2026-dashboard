@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-04 04:58:10",
+    "last_updated": "2026-12-04 15:11:13",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Letzter Cup-Achtelfinal - Servette sorgt früh für klare Verhältnisse und ist weiter",
-            "date": "03.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/19f794b.webp"
+            "title": "Nach Tätlichkeit im DFB-Pokal - Leverkusens Medina wird für 6 Spiele aus dem Verkehr gezogen",
+            "date": "04.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/47e3097.webp"
         },
         {
-            "title": "Internationale Fussball-News - Yamal fällt bis Ende Jahr aus",
-            "date": "03.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/fa90c6.webp"
+            "title": "Internationale Fussball-News - «Kleine Muskelverletzung»: Schmied fällt bis Ende Jahr aus",
+            "date": "04.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/7f89d3.webp"
         }
     ],
     "schedule": {
