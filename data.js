@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-03 18:23:35",
+    "last_updated": "2026-12-04 04:58:10",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Letzter Cup-Achtelfinal - Servette sorgt früh für klare Verhältnisse und ist weiter",
+            "date": "03.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/19f794b.webp"
+        },
         {
             "title": "Internationale Fussball-News - Yamal fällt bis Ende Jahr aus",
             "date": "03.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/fa90c6.webp"
-        },
-        {
-            "title": "News aus der Super League - Luzerns Toggenburger 6 bis 8 Wochen out",
-            "date": "03.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/cb35cf.webp"
         }
     ],
     "schedule": {
