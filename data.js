@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-04 23:27:11",
+    "last_updated": "2026-12-05 12:56:11",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Fussball aus den Topligen - Ulreich hext Bayern an die Spitze – Dämpfer für die Roma",
-            "date": "04.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/70fb225.webp"
+            "title": "Auslosung EM-Qualifikation - Der Nati droht ein grosser Brocken",
+            "date": "05.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/ed7c26a.webp"
         },
         {
-            "title": "Ehemaliger Uefa-Präsident - Platini verklagt Fifa auf 50 Millionen Euro Schadenersatz",
-            "date": "04.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/7f1159.webp"
+            "title": "Mit dem FCZ den Tritt gefunden - Avancen des Ex-Klubs lassen Koller kalt – zumindest vorerst",
+            "date": "05.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/9cc7c7.webp"
         }
     ],
     "schedule": {
