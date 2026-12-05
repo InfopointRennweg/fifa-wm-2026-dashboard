@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-05 20:48:28",
+    "last_updated": "2026-12-05 22:45:54",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Fussball aus den Topligen - Akanji erlebt mit Inter Auferstehung vom 1:4 zum 4:4",
+            "title": "16. Runde der Super League - Steffen vom Unglücksraben zum Helden: Lugano spielt beim FCZ 1:1",
             "date": "05.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/0c2cd4.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/f57b3d.webp"
         },
         {
-            "title": "16. Runde in der Super League - Fernandes' abgefälschter Schuss reicht: YB jubelt auch in Vaduz",
+            "title": "Fussball aus den Topligen - Akanji erlebt Inter-Auferstehung zum 4:4 – Gavi trifft für Barça",
             "date": "05.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/88e842.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/0c2cd4.webp"
         }
     ],
     "schedule": {
