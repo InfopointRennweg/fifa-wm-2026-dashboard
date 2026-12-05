@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-05 12:56:11",
+    "last_updated": "2026-12-05 15:50:40",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Premier League am Samstag - Chelsea schlägt «Reds» klar – ManUnited-Fans blockieren Teambus",
+            "date": "05.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/ed1ec9.webp"
+        },
         {
             "title": "Auslosung EM-Qualifikation - Der Nati droht ein grosser Brocken",
             "date": "05.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/ed7c26a.webp"
-        },
-        {
-            "title": "Mit dem FCZ den Tritt gefunden - Avancen des Ex-Klubs lassen Koller kalt – zumindest vorerst",
-            "date": "05.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/9cc7c7.webp"
         }
     ],
     "schedule": {
