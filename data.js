@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-05 15:50:40",
+    "last_updated": "2026-12-05 20:48:28",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Premier League am Samstag - Chelsea schlägt «Reds» klar – ManUnited-Fans blockieren Teambus",
+            "title": "Fussball aus den Topligen - Akanji erlebt mit Inter Auferstehung vom 1:4 zum 4:4",
             "date": "05.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ed1ec9.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/0c2cd4.webp"
         },
         {
-            "title": "Auslosung EM-Qualifikation - Der Nati droht ein grosser Brocken",
+            "title": "16. Runde in der Super League - Fernandes' abgefälschter Schuss reicht: YB jubelt auch in Vaduz",
             "date": "05.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ed7c26a.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/88e842.webp"
         }
     ],
     "schedule": {
