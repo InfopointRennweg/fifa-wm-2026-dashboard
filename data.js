@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-06 12:53:41",
+    "last_updated": "2026-12-06 15:51:43",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "16. Runde in der Super League - Celar rettet Basel mit Penalty in letzter Minute ein Remis",
+            "date": "06.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/89ff18.webp"
+        },
         {
             "title": "Presseschau zur Frauen-Nati - «Ein selbstverschuldetes Fiasko» & Navarro im Zentrum der Kritik",
             "date": "06.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/a1f851.webp"
-        },
-        {
-            "title": "16. Runde der Super League - Steffen vom Unglücksraben zum Helden: Lugano spielt beim FCZ 1:1",
-            "date": "05.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/f57b3d.webp"
         }
     ],
     "schedule": {
