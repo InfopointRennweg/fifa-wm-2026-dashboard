@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-06 15:51:43",
+    "last_updated": "2026-12-06 20:50:34",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "16. Runde in der Super League - Celar rettet Basel mit Penalty in letzter Minute ein Remis",
+            "title": "Fussball aus den Topligen - Dezimiertes Real spielt nur 1:1 – auch Lazio gibt Punkte ab",
             "date": "06.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/89ff18.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/72b1ef.webp"
         },
         {
-            "title": "Presseschau zur Frauen-Nati - «Ein selbstverschuldetes Fiasko» & Navarro im Zentrum der Kritik",
+            "title": "Auslosung EM-Qualifikation - Krachernationen umgangen: Schweiz trifft auf Dänen und Schotten",
             "date": "06.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/a1f851.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/52f293.webp"
         }
     ],
     "schedule": {
