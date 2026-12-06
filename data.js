@@ -1,11 +1,11 @@
 const dashboardData = {
-    "last_updated": "2026-12-06 20:50:34",
+    "last_updated": "2026-12-06 22:52:23",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Fussball aus den Topligen - Dezimiertes Real spielt nur 1:1 – auch Lazio gibt Punkte ab",
+            "title": "Fussball aus den Topligen - Jashari schiesst Milan zum Sieg – dezimiertes Real spielt nur 1:1",
             "date": "06.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/72b1ef.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/3a4ee9.webp"
         },
         {
             "title": "Auslosung EM-Qualifikation - Krachernationen umgangen: Schweiz trifft auf Dänen und Schotten",
