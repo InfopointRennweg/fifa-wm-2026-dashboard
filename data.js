@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-06 22:52:23",
+    "last_updated": "2026-12-07 14:41:41",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Fussball aus den Topligen - Jashari schiesst Milan zum Sieg – dezimiertes Real spielt nur 1:1",
-            "date": "06.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/3a4ee9.webp"
+            "title": "Internationale Fussball-News - Gruppe um Amazon-Gründer Bezos erwirbt Anteile am FC Liverpool",
+            "date": "07.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/446f23.webp"
         },
         {
-            "title": "Auslosung EM-Qualifikation - Krachernationen umgangen: Schweiz trifft auf Dänen und Schotten",
-            "date": "06.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/52f293.webp"
+            "title": "Zwei Heimspiele im März 2027 - Schweiz startet EM-Quali-Kampagne gegen Lettland und Malta",
+            "date": "07.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/f54456.webp"
         }
     ],
     "schedule": {
