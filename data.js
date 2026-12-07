@@ -1,5 +1,5 @@
 const dashboardData = {
-    "last_updated": "2026-12-07 14:41:41",
+    "last_updated": "2026-12-07 20:00:21",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
