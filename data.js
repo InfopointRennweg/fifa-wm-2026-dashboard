@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-08 18:54:25",
+    "last_updated": "2026-12-08 23:43:15",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "«Ref Cam» im Cup-Knaller - Schärer zu Shaqiri: «In England wird auch besser gespielt»",
+            "title": "Champions League: Round-up - Barcelona bezwingt City – Schärer bei Tumulten in Athen gefordert",
             "date": "08.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/4f071b.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/289c15.webp"
         },
         {
-            "title": "Vom Stürmerstar zum König - «Was für eine Reise»: Wayne Rooney gewinnt Dschungelcamp",
+            "title": "Champions League, 6. Spieltag - Jurasek-Show: Bayern blamieren sich auch zu Hause gegen Prag",
             "date": "08.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/369f4f.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/e9ac4a9.webp"
         }
     ],
     "schedule": {
