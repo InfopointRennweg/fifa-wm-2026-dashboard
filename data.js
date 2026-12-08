@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-08 05:19:21",
+    "last_updated": "2026-12-08 15:10:53",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Fussball aus den Topligen - Vargas führt Sevilla mit zwei Toren zum Sieg",
-            "date": "07.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/89c19c.webp"
+            "title": "«Ref Cam» im Cup-Knaller - Schärer zu Shaqiri: «In England wird auch besser gespielt»",
+            "date": "08.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/4f071b.webp"
         },
         {
-            "title": "Internationale Fussball-News - Gruppe um Amazon-Gründer Bezos erwirbt Anteile am FC Liverpool",
-            "date": "07.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/446f23.webp"
+            "title": "Vom Stürmerstar zum König - «Was für eine Reise»: Wayne Rooney gewinnt Dschungelcamp",
+            "date": "08.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/369f4f.webp"
         }
     ],
     "schedule": {
