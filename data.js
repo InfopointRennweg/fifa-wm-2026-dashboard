@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-07 20:00:21",
+    "last_updated": "2026-12-08 02:28:25",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Fussball aus den Topligen - Vargas führt Sevilla mit zwei Toren zum Sieg",
+            "date": "07.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/89c19c.webp"
+        },
         {
             "title": "Internationale Fussball-News - Gruppe um Amazon-Gründer Bezos erwirbt Anteile am FC Liverpool",
             "date": "07.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/446f23.webp"
-        },
-        {
-            "title": "Zwei Heimspiele im März 2027 - Schweiz startet EM-Quali-Kampagne gegen Lettland und Malta",
-            "date": "07.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/f54456.webp"
         }
     ],
     "schedule": {
