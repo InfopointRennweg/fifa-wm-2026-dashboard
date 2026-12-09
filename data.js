@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-09 02:01:26",
+    "last_updated": "2026-12-09 17:38:17",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Champions League: Round-up - Barcelona bezwingt City – Schärer bei Tumulten in Athen gefordert",
-            "date": "08.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/289c15.webp"
+            "title": "Scham statt Torjubel - Teamkollege entschuldigt sich bei Ronaldo nach «Torklau»",
+            "date": "09.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/749a7d.webp"
         },
         {
-            "title": "Champions League, 6. Spieltag - Jurasek-Show: Bayern blamieren sich auch zu Hause gegen Prag",
-            "date": "08.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/e9ac4a9.webp"
+            "title": "News aus der Super League - Vaduz holt neuen Verteidiger",
+            "date": "09.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/471637.webp"
         }
     ],
     "schedule": {
