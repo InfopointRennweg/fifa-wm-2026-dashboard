@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-09 21:28:58",
+    "last_updated": "2026-12-10 03:29:06",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Scham statt Torjubel - Teamkollege entschuldigt sich bei Ronaldo nach «Torklau»",
+            "title": "Fussball aus den Topligen - Amdouni rettet Burnley einen Punkt",
             "date": "09.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/749a7d.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/ede874.webp"
         },
         {
-            "title": "News aus der Super League - Vaduz holt neuen Verteidiger",
+            "title": "Champions League: Round-up - Beier schiesst den BVB spät zum Sieg – Liverpool verliert zuhause",
             "date": "09.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/471637.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/94b70a.webp"
         }
     ],
     "schedule": {
