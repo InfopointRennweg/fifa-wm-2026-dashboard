@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-10 06:21:39",
+    "last_updated": "2026-12-10 19:14:21",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Fussball aus den Topligen - Amdouni rettet Burnley einen Punkt",
-            "date": "09.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ede874.webp"
+            "title": "Beim Gegenentwurf zu RB - Stadionname für 500 Euro? Kuriose Lotterie in Salzburg",
+            "date": "10.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/9e35c0d.webp"
         },
         {
-            "title": "Champions League: Round-up - Beier schiesst den BVB spät zum Sieg – Liverpool verliert zuhause",
-            "date": "09.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/94b70a.webp"
+            "title": "Internationale Fussball-News - Nach Arthroskopie: Kobel fehlt dem BVB im Jahresendspurt",
+            "date": "10.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/08b976.webp"
         }
     ],
     "schedule": {
