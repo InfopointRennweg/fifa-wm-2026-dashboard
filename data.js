@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-10 19:14:21",
+    "last_updated": "2026-12-10 23:16:42",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Beim Gegenentwurf zu RB - Stadionname für 500 Euro? Kuriose Lotterie in Salzburg",
+            "title": "Europa League: Round-up - Jashari führt Milan mit Tor und Vorlage zum Sieg gegen Sunderland",
             "date": "10.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/9e35c0d.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/29c211d.webp"
         },
         {
-            "title": "Internationale Fussball-News - Nach Arthroskopie: Kobel fehlt dem BVB im Jahresendspurt",
+            "title": "5. Runde der Conference League - Reichmuths Doppelpack reicht nicht – Thun unterliegt auch Gent",
             "date": "10.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/08b976.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/c0b2a3.webp"
         }
     ],
     "schedule": {
