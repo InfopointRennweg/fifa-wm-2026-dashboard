@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-11 08:09:46",
+    "last_updated": "2026-12-11 20:28:13",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Europa League: Round-up - Jashari führt Milan mit Tor und Vorlage zum Sieg gegen Sunderland",
-            "date": "10.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/29c211d.webp"
+            "title": "Internationale Fussball-News - Weltmeister-Goalie Hugo Lloris beendet Karriere",
+            "date": "11.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/fb411d.webp"
         },
         {
-            "title": "5. Runde der Conference League - Reichmuths Doppelpack reicht nicht – Thun unterliegt auch Gent",
-            "date": "10.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/c0b2a3.webp"
+            "title": "Auslosung Frauen-WM 2027 - Gastgeber Brasilien eröffnet WM gegen Neuseeland",
+            "date": "11.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/adaac8.webp"
         }
     ],
     "schedule": {
