@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-11 20:28:13",
+    "last_updated": "2026-12-11 23:48:29",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Fussball aus den Topligen - Auswärts klappt's mit dem Toreschiessen: Schalke siegt beim HSV",
+            "date": "11.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/2b3d40.webp"
+        },
         {
             "title": "Internationale Fussball-News - Weltmeister-Goalie Hugo Lloris beendet Karriere",
             "date": "11.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/fb411d.webp"
-        },
-        {
-            "title": "Auslosung Frauen-WM 2027 - Gastgeber Brasilien eröffnet WM gegen Neuseeland",
-            "date": "11.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/adaac8.webp"
         }
     ],
     "schedule": {
