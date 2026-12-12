@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-12 19:17:31",
+    "last_updated": "2026-12-12 22:33:18",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Erster Auswärtssieg - Dank Dalipi-Doppelpack: Vaduz ärgert St. Gallen",
+            "title": "5:1-Heimsieg gegen Lausanne - Dreierpack: Essende schiesst YB an die Tabellenspitze",
             "date": "12.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/73e8fc.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/f75e44.webp"
         },
         {
-            "title": "Bundesliga: 13. Spieltag - Verrückter Bundesliga-Samstag – Rieder trifft gegen Dortmund",
+            "title": "Fussball aus den Topligen - ManCity lässt Punkte liegen – Barcelona mit Kantersieg",
             "date": "12.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/93f495.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/4228d9.webp"
         }
     ],
     "schedule": {
