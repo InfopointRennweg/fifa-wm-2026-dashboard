@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-12 06:01:41",
+    "last_updated": "2026-12-12 08:21:17",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Fussball aus den Topligen - Auswärts klappt's mit dem Toreschiessen: Schalke siegt beim HSV",
-            "date": "11.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/2b3d40.webp"
+            "title": "Kampf um Tabellenspitze - Erstmals seit August: YB kann wieder Leader werden",
+            "date": "12.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/cfe0ca.webp"
         },
         {
-            "title": "Internationale Fussball-News - Weltmeister-Goalie Hugo Lloris beendet Karriere",
-            "date": "11.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/fb411d.webp"
+            "title": "296. Zürcher Derby - Die FCZ-Serie begann im Derby – endet sie auch dort?",
+            "date": "12.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/83ce5b.webp"
         }
     ],
     "schedule": {
