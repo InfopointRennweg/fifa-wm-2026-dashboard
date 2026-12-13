@@ -1,9 +1,9 @@
 const dashboardData = {
-    "last_updated": "2026-12-13 18:50:28",
+    "last_updated": "2026-12-13 22:01:32",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Bundesliga am Sonntag - Bayern kassieren 1. Ligapleite – Freiburg zieht vorbei",
+            "title": "Bundesliga am Sonntag - Bayern kassieren 1. Ligapleite und verlieren 2 Plätze",
             "date": "13.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/50b6af.webp"
         },
