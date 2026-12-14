@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-14 06:39:06",
+    "last_updated": "2026-12-14 20:26:01",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Bundesliga am Sonntag - Bayern kassieren 1. Ligapleite und verlieren 2 Plätze",
-            "date": "13.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/50b6af.webp"
+            "title": "Internationale Fussball-News - Galliani neuer Verbandspräsident Italiens – Acerbi hört auf",
+            "date": "14.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/9bb157.webp"
         },
         {
-            "title": "Joker Boteli mit Siegtreffer - Spätes Drama im Wallis: Sion ringt den FCB mit 3:2 nieder",
-            "date": "13.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/5559d2d.webp"
+            "title": "Schweizer Fussball-News - 2. und 3. Februar: Drei Cup-Viertelfinals sind angesetzt",
+            "date": "14.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/dce659b.webp"
         }
     ],
     "schedule": {
