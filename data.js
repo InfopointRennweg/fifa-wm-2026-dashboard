@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-15 10:15:39",
+    "last_updated": "2026-12-15 12:57:03",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Schweizer Fussball-News - Torjäger Kehrer fehlt Winterthur monatelang",
+            "title": "Längere Ferien und mehr Pausen - Einigung mit Uefa: Mehr Ruhezeiten für Fussball-Profis",
             "date": "15.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/e7f56aa.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/56a356.webp"
         },
         {
-            "title": "Internationale Fussball-News - Galliani neuer Verbandspräsident Italiens – Acerbi hört auf",
-            "date": "14.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/9bb157.webp"
+            "title": "Schweizer Fussball-News - Kreuzer neuer FCB-Sportdirektor – Kehrer fehlt Winterthur lange",
+            "date": "15.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/5c9b2a.webp"
         }
     ],
     "schedule": {
