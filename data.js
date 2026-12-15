@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-15 02:23:35",
+    "last_updated": "2026-12-15 10:15:39",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Schweizer Fussball-News - Torjäger Kehrer fehlt Winterthur monatelang",
+            "date": "15.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/e7f56aa.webp"
+        },
         {
             "title": "Internationale Fussball-News - Galliani neuer Verbandspräsident Italiens – Acerbi hört auf",
             "date": "14.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/9bb157.webp"
-        },
-        {
-            "title": "Schweizer Fussball-News - 2. und 3. Februar: Drei Cup-Viertelfinals sind angesetzt",
-            "date": "14.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/dce659b.webp"
         }
     ],
     "schedule": {
