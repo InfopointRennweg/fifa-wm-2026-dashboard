@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-15 12:57:03",
+    "last_updated": "2026-12-16 00:01:22",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Längere Ferien und mehr Pausen - Einigung mit Uefa: Mehr Ruhezeiten für Fussball-Profis",
+            "title": "Haaland an der Spitze abgelöst - 250 Mio. Euro: Yamal stellt Marktwert-Rekord auf",
             "date": "15.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/56a356.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/efe3f3.webp"
         },
         {
-            "title": "Schweizer Fussball-News - Kreuzer neuer FCB-Sportdirektor – Kehrer fehlt Winterthur lange",
+            "title": "Strategie bis 2030 - SFV will den Boom nutzen",
             "date": "15.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/5c9b2a.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/b536d7.webp"
         }
     ],
     "schedule": {
