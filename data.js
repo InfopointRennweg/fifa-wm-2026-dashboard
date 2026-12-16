@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-16 21:19:38",
+    "last_updated": "2026-12-16 23:10:42",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Women's Champions League - Servette Chênois unterliegt Paris und scheidet aus",
+            "date": "16.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/64c09f.webp"
+        },
         {
             "title": "2:0-Sieg vs. Mamelodi Sundowns - PSG verteidigt Titel im Intercontinental Cup",
             "date": "16.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/c146ab.webp"
-        },
-        {
-            "title": "Wohl weiterhin 48 Teams - Alle sechs Gastgeber bei der WM 2030 dabei",
-            "date": "16.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/e23be7.webp"
         }
     ],
     "schedule": {
