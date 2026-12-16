@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-16 17:27:34",
+    "last_updated": "2026-12-16 21:19:38",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "2:0-Sieg vs. Mamelodi Sundowns - PSG verteidigt Titel im Intercontinental Cup",
+            "date": "16.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/c146ab.webp"
+        },
         {
             "title": "Wohl weiterhin 48 Teams - Alle sechs Gastgeber bei der WM 2030 dabei",
             "date": "16.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/e23be7.webp"
-        },
-        {
-            "title": "Letztes Spiel in CL-Ligaphase - Für Servette Chênois geht es ums europäische Überwintern",
-            "date": "16.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/c847ca.webp"
         }
     ],
     "schedule": {
