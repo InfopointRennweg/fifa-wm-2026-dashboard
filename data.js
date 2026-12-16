@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-16 07:44:59",
+    "last_updated": "2026-12-16 15:05:06",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Letztes Spiel in CL-Ligaphase - Für Servette Chênois geht es ums europäische Überwintern",
+            "date": "16.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/c847ca.webp"
+        },
         {
             "title": "Haaland an der Spitze abgelöst - 250 Mio. Euro: Yamal stellt Marktwert-Rekord auf",
             "date": "15.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/efe3f3.webp"
-        },
-        {
-            "title": "Strategie bis 2030 - SFV will den Boom nutzen",
-            "date": "15.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/b536d7.webp"
         }
     ],
     "schedule": {
