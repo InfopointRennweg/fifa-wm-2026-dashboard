@@ -1,9 +1,9 @@
 const dashboardData = {
-    "last_updated": "2026-12-17 13:36:27",
+    "last_updated": "2026-12-17 18:00:14",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "News aus der Super League - Kriens-Leihe beendet: YB leiht Rufener neu nach Vaduz aus",
+            "title": "Schweizer Fussball-News - YB leiht Rufener neu nach Vaduz aus – Cup-Viertelfinals angesetzt",
             "date": "17.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/033106.webp"
         },
