@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-17 18:00:14",
+    "last_updated": "2026-12-17 20:42:17",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Internationale Fussball-News - Wegen Finanzverstössen: Marseille wird Punkt abgezogen",
+            "date": "17.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/7cc681.webp"
+        },
         {
             "title": "Schweizer Fussball-News - YB leiht Rufener neu nach Vaduz aus – Cup-Viertelfinals angesetzt",
             "date": "17.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/033106.webp"
-        },
-        {
-            "title": "Luganos Gegner im Fokus - Sint-Truidense VV: Ein Stück Japan mitten in Belgien",
-            "date": "17.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ec1119.webp"
         }
     ],
     "schedule": {
