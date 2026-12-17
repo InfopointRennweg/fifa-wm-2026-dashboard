@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-16 23:10:42",
+    "last_updated": "2026-12-17 10:46:18",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Women's Champions League - Servette Chênois unterliegt Paris und scheidet aus",
-            "date": "16.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/64c09f.webp"
+            "title": "News aus der Super League - Kriens-Leihe beendet: YB leiht Rufener neu nach Vaduz aus",
+            "date": "17.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/033106.webp"
         },
         {
-            "title": "2:0-Sieg vs. Mamelodi Sundowns - PSG verteidigt Titel im Intercontinental Cup",
-            "date": "16.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/c146ab.webp"
+            "title": "Luganos Gegner im Fokus - Sint-Truidense VV: Ein Stück Japan mitten in Belgien",
+            "date": "17.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/ec1119.webp"
         }
     ],
     "schedule": {
