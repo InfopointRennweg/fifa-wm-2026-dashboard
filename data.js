@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-18 17:49:36",
+    "last_updated": "2026-12-18 20:43:59",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Fussball aus den Topligen - 6:2-Sieg: Leader Lazio mit Statement",
+            "date": "18.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/a9456b.webp"
+        },
         {
             "title": "SRF-Livespiel am Samstag - Ereilt Jokanovic das gleiche Schicksal wie Magnin?",
             "date": "18.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/30dbbf.webp"
-        },
-        {
-            "title": "Croci-Torti als Antreiber - Wie der FC Lugano zum Abbild seines Trainers wurde",
-            "date": "18.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/985d02.webp"
         }
     ],
     "schedule": {
