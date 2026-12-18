@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-17 20:42:17",
+    "last_updated": "2026-12-18 10:19:44",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Internationale Fussball-News - Wegen Finanzverstössen: Marseille wird Punkt abgezogen",
-            "date": "17.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/7cc681.webp"
+            "title": "Internationale Fussball-News - Probierz wird Lettlands Nationaltrainer",
+            "date": "18.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/af09c6.webp"
         },
         {
-            "title": "Schweizer Fussball-News - YB leiht Rufener neu nach Vaduz aus – Cup-Viertelfinals angesetzt",
+            "title": "Conference League: Round-up - Monaco und Freiburg souverän – Ajax büsst spät für frühe Rote",
             "date": "17.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/033106.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/f64aec.webp"
         }
     ],
     "schedule": {
