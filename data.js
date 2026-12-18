@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-18 13:09:22",
+    "last_updated": "2026-12-18 17:49:36",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Internationale Fussball-News - Probierz wird Lettlands Nationaltrainer",
+            "title": "SRF-Livespiel am Samstag - Ereilt Jokanovic das gleiche Schicksal wie Magnin?",
             "date": "18.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/af09c6.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/30dbbf.webp"
         },
         {
-            "title": "Conference League: Round-up - Monaco und Freiburg souverän – Ajax büsst spät für frühe Rote",
-            "date": "17.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/f64aec.webp"
+            "title": "Croci-Torti als Antreiber - Wie der FC Lugano zum Abbild seines Trainers wurde",
+            "date": "18.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/985d02.webp"
         }
     ],
     "schedule": {
