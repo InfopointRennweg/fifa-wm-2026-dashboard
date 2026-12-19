@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-19 12:37:39",
+    "last_updated": "2026-12-19 17:14:43",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "1:0-Finalsieg - Müllers Vancouver Whitecaps erstmals MLS-Champion",
+            "title": "Bundesliga: 14. Runde - Leverkusen (vorübergehend) Leader – Mainz vergibt 2:0-Führung",
             "date": "19.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/7f2848.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/0bd753.webp"
         },
         {
-            "title": "Bundesliga am Freitag - Souverän gegen Bremen: Bayern setzen BVB unter Druck",
-            "date": "18.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/7d0567.webp"
+            "title": "Schweizer Fussball-News - Aarau trennt sich von Sportchef Zverotic",
+            "date": "19.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/efea69.webp"
         }
     ],
     "schedule": {
