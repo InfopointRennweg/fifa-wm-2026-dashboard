@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-18 20:43:59",
+    "last_updated": "2026-12-19 09:52:28",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Fussball aus den Topligen - 6:2-Sieg: Leader Lazio mit Statement",
-            "date": "18.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/a9456b.webp"
+            "title": "1:0-Finalsieg - Müllers Vancouver Whitecaps erstmals MLS-Champion",
+            "date": "19.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/7f2848.webp"
         },
         {
-            "title": "SRF-Livespiel am Samstag - Ereilt Jokanovic das gleiche Schicksal wie Magnin?",
+            "title": "Bundesliga am Freitag - Souverän gegen Bremen: Bayern setzen BVB unter Druck",
             "date": "18.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/30dbbf.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/7d0567.webp"
         }
     ],
     "schedule": {
