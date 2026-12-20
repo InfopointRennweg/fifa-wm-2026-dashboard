@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-20 12:43:50",
+    "last_updated": "2026-12-20 17:28:22",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Trainer Gourvennec angezählt - Seit Mutandwa fehlt, fehlen Servette Tore und Punkte",
+            "title": "Premier League: 16. Runde - Ndoye trifft bei Forest-Sieg – Manchester United nun Letzter",
             "date": "20.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/3d368b.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/2ff689.webp"
         },
         {
-            "title": "Beim Stand von 1:0 - FC Basel – FC Zürich wegen Starkregens abgebrochen",
-            "date": "19.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/0de2b1f.webp"
+            "title": "Lange Überzahl gegen Vaduz - Lugano holt spät ein 0:2 auf – und ärgert sich dennoch",
+            "date": "20.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/756e17e.webp"
         }
     ],
     "schedule": {
