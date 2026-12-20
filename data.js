@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-20 17:28:22",
+    "last_updated": "2026-12-20 20:14:33",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Premier League: 16. Runde - Ndoye trifft bei Forest-Sieg – Manchester United nun Letzter",
+            "title": "Bundesliga, 14. Runde - Freiburg bodigt Stuttgart spät, Hoffenheim mit Kantersieg",
             "date": "20.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/2ff689.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/a0d0ff.webp"
         },
         {
-            "title": "Lange Überzahl gegen Vaduz - Lugano holt spät ein 0:2 auf – und ärgert sich dennoch",
+            "title": "2:1-Sieg gegen Servette - YB nutzt Lugano-Patzer und ist Wintermeister",
             "date": "20.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/756e17e.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/b43b193.webp"
         }
     ],
     "schedule": {
