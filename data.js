@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-19 19:55:43",
+    "last_updated": "2026-12-20 09:55:23",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Beim Stand von 1:0 - FC Basel – FC Zürich wegen Starkregens abgebrochen",
+            "date": "19.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/0de2b1f.webp"
+        },
         {
             "title": "3:2-Heimsieg gegen Luzern - GC-Verteidiger Pllana: Zuerst Brummschädel, dann Matchwinner",
             "date": "19.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/1d97e5.webp"
-        },
-        {
-            "title": "2:2 in Lausanne - Daschner und VAR retten St. Gallen einen Punkt",
-            "date": "19.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/2c0c7b.webp"
         }
     ],
     "schedule": {
