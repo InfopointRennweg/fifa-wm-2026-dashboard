@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-20 09:55:23",
+    "last_updated": "2026-12-20 12:43:50",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Trainer Gourvennec angezählt - Seit Mutandwa fehlt, fehlen Servette Tore und Punkte",
+            "date": "20.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/3d368b.webp"
+        },
         {
             "title": "Beim Stand von 1:0 - FC Basel – FC Zürich wegen Starkregens abgebrochen",
             "date": "19.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/0de2b1f.webp"
-        },
-        {
-            "title": "3:2-Heimsieg gegen Luzern - GC-Verteidiger Pllana: Zuerst Brummschädel, dann Matchwinner",
-            "date": "19.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/1d97e5.webp"
         }
     ],
     "schedule": {
