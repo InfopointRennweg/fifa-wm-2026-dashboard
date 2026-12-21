@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-20 20:14:33",
+    "last_updated": "2026-12-21 11:31:12",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Bundesliga, 14. Runde - Freiburg bodigt Stuttgart spät, Hoffenheim mit Kantersieg",
-            "date": "20.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/a0d0ff.webp"
+            "title": "News aus der Super League - Vaduz-Goalie Schaffran muss 2 Spiele zuschauen",
+            "date": "21.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/bf45f5.webp"
         },
         {
-            "title": "2:1-Sieg gegen Servette - YB nutzt Lugano-Patzer und ist Wintermeister",
-            "date": "20.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/b43b193.webp"
+            "title": "Mit Augsburg im Schuss - Fabian Rieder: Viele Glücksmomente und ein guter Rat an YB",
+            "date": "21.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/0b25d0f.webp"
         }
     ],
     "schedule": {
