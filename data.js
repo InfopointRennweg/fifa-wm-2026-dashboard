@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-21 11:31:12",
+    "last_updated": "2026-12-21 15:55:28",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "News aus der Super League - Vaduz-Goalie Schaffran muss 2 Spiele zuschauen",
+            "title": "Internationale Fussball-News - Martinez folgt bei den USA auf Pochettino",
             "date": "21.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/bf45f5.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/8b910c8.webp"
         },
         {
-            "title": "Mit Augsburg im Schuss - Fabian Rieder: Viele Glücksmomente und ein guter Rat an YB",
+            "title": "Tor-Fabrik Young Boys - Nur in Luxemburg fallen mehr Tore als in der Super League",
             "date": "21.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/0b25d0f.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/672b22.webp"
         }
     ],
     "schedule": {
