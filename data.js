@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-22 10:59:29",
+    "last_updated": "2026-12-22 14:27:25",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Bescherung in der Super League - Wellness für Lugano – Pyramiden für den FCZ – Beton für Thun",
+            "date": "22.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/ed7e5d.webp"
+        },
         {
             "title": "Internationale Fussball-News - Neymar macht weiter und verlängert bei Jugendklub Santos",
             "date": "22.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/ee8890.webp"
-        },
-        {
-            "title": "Premier League, 16. Runde - Manzambi assistiert bei Villa-Sieg gegen Chelsea zweimal",
-            "date": "21.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/4e275c.webp"
         }
     ],
     "schedule": {
