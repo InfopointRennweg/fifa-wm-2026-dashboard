@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-23 11:10:17",
+    "last_updated": "2026-12-23 14:10:04",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Internationale Fussball-News - Fink übernimmt in Karlsruhe – 8 Jahre Haft für Promes",
+            "date": "23.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/ce1427c.webp"
+        },
         {
             "title": "News aus der Super League - Beyer von Winterthur zurück zu Vaduz",
             "date": "23.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/14c582.webp"
-        },
-        {
-            "title": "Team der Stunde in Italien - Beflügeltes Lazio holt sich die «Supercoppa» gegen Inter",
-            "date": "23.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/10d579.webp"
         }
     ],
     "schedule": {
