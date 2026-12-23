@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-22 21:38:01",
+    "last_updated": "2026-12-23 11:10:17",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Bescherung in der Super League - Wellness für Lugano – Pyramiden für den FCZ – Beton für Thun",
-            "date": "22.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ed7e5d.webp"
+            "title": "News aus der Super League - Beyer von Winterthur zurück zu Vaduz",
+            "date": "23.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/14c582.webp"
         },
         {
-            "title": "Internationale Fussball-News - Neymar verlängert bei Santos – Kerr kehrt zu Chelsea zurück",
-            "date": "22.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ee8890.webp"
+            "title": "Team der Stunde in Italien - Beflügeltes Lazio holt sich die «Supercoppa» gegen Inter",
+            "date": "23.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/10d579.webp"
         }
     ],
     "schedule": {
