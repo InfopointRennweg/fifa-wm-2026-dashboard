@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-23 14:10:04",
+    "last_updated": "2026-12-23 19:14:34",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Ohne Super-League-Erfolg - Basel trennt sich von Jokanovic",
+            "date": "23.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/e86a59.webp"
+        },
         {
             "title": "Internationale Fussball-News - Fink übernimmt in Karlsruhe – 8 Jahre Haft für Promes",
             "date": "23.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/ce1427c.webp"
-        },
-        {
-            "title": "News aus der Super League - Beyer von Winterthur zurück zu Vaduz",
-            "date": "23.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/14c582.webp"
         }
     ],
     "schedule": {
