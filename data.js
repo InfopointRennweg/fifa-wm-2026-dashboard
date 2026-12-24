@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-24 14:12:27",
+    "last_updated": "2026-12-24 19:07:54",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "1. Station nach YB-Entlassung - Zurück im Trainerbusiness: Contini übernimmt den FC Aarau",
+            "date": "24.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/77f931.webp"
+        },
         {
             "title": "9. FCB-Coach unter Degen weg - 89 Tage im Amt: Jokanovic steht für den ex aequo Minusrekord",
             "date": "24.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/0a7224.webp"
-        },
-        {
-            "title": "Ohne Super-League-Erfolg - Basel trennt sich von Jokanovic",
-            "date": "23.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/e86a59.webp"
         }
     ],
     "schedule": {
