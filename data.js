@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-25 14:09:02",
+    "last_updated": "2026-12-25 18:55:52",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Internationale Fussball-News - Richarlison nimmt in der Türkei neuen Anlauf",
+            "title": "7 Spiele in der Premier League - Dieses Jahr bietet der Boxing Day wieder volles Programm",
             "date": "25.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/d3ae31.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/238f8f.webp"
         },
         {
-            "title": "1. Station nach YB-Entlassung - Zurück im Trainerbusiness: Contini übernimmt den FC Aarau",
-            "date": "24.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/77f931.webp"
+            "title": "Winkt nun an den richtigen Ort - Heuer noch ungeschlagen: Hürzeler im Dezember plötzlich im Hoch",
+            "date": "25.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/ea8b80.webp"
         }
     ],
     "schedule": {
