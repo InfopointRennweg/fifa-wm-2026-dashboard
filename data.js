@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-25 11:19:40",
+    "last_updated": "2026-12-25 14:09:02",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Internationale Fussball-News - Richarlison nimmt in der Türkei neuen Anlauf",
+            "date": "25.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/d3ae31.webp"
+        },
         {
             "title": "1. Station nach YB-Entlassung - Zurück im Trainerbusiness: Contini übernimmt den FC Aarau",
             "date": "24.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/77f931.webp"
-        },
-        {
-            "title": "9. FCB-Coach unter Degen weg - 89 Tage im Amt: Jokanovic steht für den ex aequo Minusrekord",
-            "date": "24.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/0a7224.webp"
         }
     ],
     "schedule": {
