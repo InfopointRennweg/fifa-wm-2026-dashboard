@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-26 10:48:50",
+    "last_updated": "2026-12-26 13:33:57",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Internationale Fussball-News - Jansen übernimmt in seiner Heimat Feyenoord",
+            "date": "26.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/f5d697.webp"
+        },
         {
             "title": "7 Spiele in der Premier League - Dieses Jahr bietet der Boxing Day wieder volles Programm",
             "date": "25.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/238f8f.webp"
-        },
-        {
-            "title": "Winkt nun an den richtigen Ort - Heuer noch ungeschlagen: Hürzeler im Dezember plötzlich im Hoch",
-            "date": "25.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ea8b80.webp"
         }
     ],
     "schedule": {
