@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-26 13:33:57",
+    "last_updated": "2026-12-26 17:48:28",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Internationale Fussball-News - Jansen übernimmt in seiner Heimat Feyenoord",
+            "title": "1. Sieg im Dezember - 3:2 nach 1:2: Frick zieht mit Aberdeen den Kopf aus der Schlinge",
             "date": "26.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/f5d697.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/e1c610.webp"
         },
         {
-            "title": "7 Spiele in der Premier League - Dieses Jahr bietet der Boxing Day wieder volles Programm",
-            "date": "25.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/238f8f.webp"
+            "title": "Boxing Day in Premier League - Manzambi erneut mit Assist – Hürzelers Brighton weiter im Hoch",
+            "date": "26.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/9f7984.webp"
         }
     ],
     "schedule": {
