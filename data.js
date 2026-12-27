@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-27 18:11:41",
+    "last_updated": "2026-12-27 20:53:54",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Premier League am Sonntag - Manchester United verlässt dank 2:0-Sieg das Tabellenende",
+            "date": "27.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/7c0c47.webp"
+        },
         {
             "title": "1. Sieg im Dezember - 3:2 nach 1:2: Frick zieht mit Aberdeen den Kopf aus der Schlinge",
             "date": "26.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/e1c610.webp"
-        },
-        {
-            "title": "Boxing Day in Premier League - Manzambi erneut mit Assist – Hürzelers Brighton weiter im Hoch",
-            "date": "26.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/9f7984.webp"
         }
     ],
     "schedule": {
