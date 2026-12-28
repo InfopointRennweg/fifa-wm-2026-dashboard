@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-27 20:53:54",
+    "last_updated": "2026-12-28 12:48:43",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Premier League am Sonntag - Manchester United verlässt dank 2:0-Sieg das Tabellenende",
-            "date": "27.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/7c0c47.webp"
+            "title": "Kurioser Spielplan - Arsenal bleibt über die Festtage «zu Hause»",
+            "date": "28.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/bbde8b.webp"
         },
         {
-            "title": "1. Sieg im Dezember - 3:2 nach 1:2: Frick zieht mit Aberdeen den Kopf aus der Schlinge",
-            "date": "26.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/e1c610.webp"
+            "title": "Wahl fällt auf Ex-Karlsruher - Nach Jokanovic-Aus: FC Basel setzt auf Eichner",
+            "date": "28.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/ef3093.webp"
         }
     ],
     "schedule": {
