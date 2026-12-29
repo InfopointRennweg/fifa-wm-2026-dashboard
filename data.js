@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-29 20:19:36",
+    "last_updated": "2026-12-29 22:19:28",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Fussball aus den Topligen - Elvedi mit erstem Premier-League-Tor",
+            "date": "29.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/2c5501.webp"
+        },
         {
             "title": "Kurioser Spielplan - Arsenal bleibt über die Festtage «zu Hause»",
             "date": "28.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/bbde8b.webp"
-        },
-        {
-            "title": "Wahl fällt auf Ex-Karlsruher - Nach Jokanovic-Aus: FC Basel setzt auf Eichner",
-            "date": "28.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ef3093.webp"
         }
     ],
     "schedule": {
