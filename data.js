@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-30 14:36:36",
+    "last_updated": "2026-12-30 19:50:35",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Schweizer Fussball-News - Neuer Trainer für Rapperswil-Jona",
+            "title": "War Teamkollege von Neymar - Santos-Torhüter Diogenes bei Bootsausflug tödlich verunglückt",
             "date": "30.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/aeb4bd.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/babfaf.webp"
         },
         {
-            "title": "Fussball aus den Topligen - Elvedi mit erstem Premier-League-Tor",
-            "date": "29.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/2c5501.webp"
+            "title": "Internationale Fussball-News - Schreuder heuert bei Sommers FC Brügge an",
+            "date": "30.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/45b5eca.webp"
         }
     ],
     "schedule": {
