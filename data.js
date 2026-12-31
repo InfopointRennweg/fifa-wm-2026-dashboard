@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-30 22:19:58",
+    "last_updated": "2026-12-31 11:56:20",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "War Teamkollege von Neymar - Santos-Torhüter Diogenes bei Bootsausflug tödlich verunglückt",
-            "date": "30.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/babfaf.webp"
+            "title": "Johan Manzambi in aller Munde - Er entzückt nicht nur den Prinzen",
+            "date": "31.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/2d04a4.webp"
         },
         {
-            "title": "Internationale Fussball-News - Schreuder heuert bei Sommers FC Brügge an",
+            "title": "18. Spieltag Premier League - Aston Villa verspielt gegen Liverpool 2:0 – Ndoye verletzt sich",
             "date": "30.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/45b5eca.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/302fb0.webp"
         }
     ],
     "schedule": {
