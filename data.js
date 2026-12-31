@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-31 14:47:31",
+    "last_updated": "2026-12-31 20:05:33",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Johan Manzambi in aller Munde - Er entzückt nicht nur den Prinzen",
+            "title": "«Rey de America» - Trotz Final-Eklat: «WM-Bösewicht» Paredes Fussballer des Jahres",
             "date": "31.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/2d04a4.webp"
+            "image": "https://www.srf.ch/static/cms/images/320ws/f63b66.webp"
         },
         {
-            "title": "18. Spieltag Premier League - Aston Villa verspielt gegen Liverpool 2:0 – Ndoye verletzt sich",
-            "date": "30.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/302fb0.webp"
+            "title": "Johan Manzambi in aller Munde - Er entzückt nicht nur den Prinzen",
+            "date": "31.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/ed8a30.webp"
         }
     ],
     "schedule": {
