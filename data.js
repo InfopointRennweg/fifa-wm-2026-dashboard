@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2026-12-31 20:05:33",
+    "last_updated": "2026-12-31 22:04:08",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Bewegter 31. Dezember - Real: doppeltes Verletzungspech und ein neues Toptalent",
+            "date": "31.12.2026",
+            "image": "https://www.srf.ch/static/cms/images/320ws/13b42b.webp"
+        },
         {
             "title": "«Rey de America» - Trotz Final-Eklat: «WM-Bösewicht» Paredes Fussballer des Jahres",
             "date": "31.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/f63b66.webp"
-        },
-        {
-            "title": "Johan Manzambi in aller Munde - Er entzückt nicht nur den Prinzen",
-            "date": "31.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/ed8a30.webp"
         }
     ],
     "schedule": {
