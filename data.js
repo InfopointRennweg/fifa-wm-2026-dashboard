@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2027-01-01 12:11:14",
+    "last_updated": "2027-01-01 15:13:28",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "News aus der Super League - «Spielpraxis sammeln»: GC gibt Verteidiger-Talent leihweise ab",
+            "date": "01.01.2027",
+            "image": "https://www.srf.ch/static/cms/images/320ws/3f1159.webp"
+        },
         {
             "title": "Bewegter 31. Dezember - Real: doppeltes Verletzungspech und ein neues Toptalent",
             "date": "31.12.2026",
             "image": "https://www.srf.ch/static/cms/images/320ws/13b42b.webp"
-        },
-        {
-            "title": "«Rey de America» - Trotz Final-Eklat: «WM-Bösewicht» Paredes Fussballer des Jahres",
-            "date": "31.12.2026",
-            "image": "https://www.srf.ch/static/cms/images/320ws/f63b66.webp"
         }
     ],
     "schedule": {
