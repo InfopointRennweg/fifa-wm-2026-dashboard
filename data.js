@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2027-01-01 20:18:53",
+    "last_updated": "2027-01-01 22:24:09",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
+        {
+            "title": "Fussball aus den Topligen - Okafor trifft bei Leeds-Sieg",
+            "date": "01.01.2027",
+            "image": "https://www.srf.ch/static/cms/images/320ws/9335ae.webp"
+        },
         {
             "title": "Im Alter von 24 Jahren - Mamelodi-Sundowns-Spieler nach Trainingsunfall verstorben",
             "date": "01.01.2027",
             "image": "https://www.srf.ch/static/cms/images/320ws/d941bf.webp"
-        },
-        {
-            "title": "News aus der Super League - «Spielpraxis sammeln»: GC gibt Verteidiger-Talent leihweise ab",
-            "date": "01.01.2027",
-            "image": "https://www.srf.ch/static/cms/images/320ws/3f1159.webp"
         }
     ],
     "schedule": {
