@@ -1,16 +1,16 @@
 const dashboardData = {
-    "last_updated": "2027-01-01 22:24:09",
+    "last_updated": "2027-01-02 11:05:30",
     "countdown_target": "2026-06-11T19:00:00",
     "news": [
         {
-            "title": "Fussball aus den Topligen - Okafor trifft bei Leeds-Sieg",
-            "date": "01.01.2027",
-            "image": "https://www.srf.ch/static/cms/images/320ws/9335ae.webp"
+            "title": "News aus der Super League - Ullmann verlässt GC – Mutationen auch bei St. Gallen und Vaduz",
+            "date": "02.01.2027",
+            "image": "https://www.srf.ch/static/cms/images/320ws/ea18f7.webp"
         },
         {
-            "title": "Im Alter von 24 Jahren - Mamelodi-Sundowns-Spieler nach Trainingsunfall verstorben",
-            "date": "01.01.2027",
-            "image": "https://www.srf.ch/static/cms/images/320ws/d941bf.webp"
+            "title": "Internationale Fussball-News - Rückschlag für Ronaldo und Al-Nassr",
+            "date": "02.01.2027",
+            "image": "https://www.srf.ch/static/cms/images/320ws/17ff30.webp"
         }
     ],
     "schedule": {
